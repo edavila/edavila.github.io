@@ -3,5 +3,7 @@
   journal = {SERIEs: Journal of the Spanish Economic Association},
   title   = {Normative Macro-Finance: An Agenda and Ten Rules},
   year    = {2026},
-  note    = {Forthcoming}
+  month   = {October},
+  doi     = {10.1007/s13209-026-00342-3},
+  note    = {Published online}
 }
