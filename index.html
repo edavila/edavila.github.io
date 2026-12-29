@@ -28,6 +28,17 @@
       width: 250px;
       text-align: center;
     }
+    /* Two fixed-width parts per email, so the @ signs line up */
+    .profile-links span {
+      display: inline-block;
+      width: 47.5%;
+      text-align: left;
+      text-decoration: underline;
+    }
+    .profile-links span:first-child {
+      width: 52.5%;
+      text-align: right;
+    }
     .navbar-brand
     {
       font-size: x-large;
@@ -79,8 +90,8 @@
                 <a href="input/davila_cv.pdf">CV</a> |
                 <a href="https://scholar.google.com/citations?user=LTyI2MYAAAAJ">Google Scholar</a> |
                 <a href="https://github.com/edavila">Github</a><br>
-                <a href="mailto:eduardo.davila@bos.frb.org">eduardo.davila@bos.frb.org</a><br>
-                <a href="mailto:edavila.econ@gmail.com">edavila.econ@gmail.com</a>
+                <a href="mailto:eduardo.davila@bos.frb.org"><span>eduardo.davila</span><span>@bos.frb.org</span></a><br>
+                <a href="mailto:edavila.econ@gmail.com"><span>edavila.econ</span><span>@gmail.com</span></a>
             </p>
           </div>
         </div>
